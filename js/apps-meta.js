@@ -1,5 +1,8 @@
-// What NumFlash knows about NumPlay's files. Source: NumPlay's README, Makefile and release.py
-// (https://github.com/Mason363/NumPlay).
+// What NumFlash knows about NumPlay's files that isn't per-game metadata.
+//
+// Game names, taglines and icons come from upstream's kit (js/kit.js) — don't add them here.
+// This file only holds things no upstream file publishes: which launcher builds exist and what
+// they look like, how big "big" is, and the order of the home screen.
 
 export const BIG_BYTES = 1048576;
 
@@ -9,28 +12,41 @@ export const BIG_ORDER = [
   'Undertale.nwa', 'FinalEarth2.nwa', 'NumPowder.nwa',
 ];
 
-export const TAGLINES = {
-  'NumPlay.nwa': '17 games in one app',
-  'Celeste.nwa': 'The whole climb, every B-side and C-side',
-  'ChampionIsland.nwa': 'The whole island and its seven sports',
-  'HollowKnight.nwa': "From King's Pass to Hornet in Greenpath",
-  'Undertale.nwa': 'The whole Underground, to the neutral ending',
-  'FinalEarth2.nwa': 'Build a city on floating islands in space',
-  'NumPowder.nwa': 'The Powder Toy: 175 materials to mix, melt and burn',
+/**
+ * NumPlay itself, in the shapes NumPlay publishes it. These are launcher builds, not games, so the
+ * kit has no entry for them beyond their icon (kit/variants/). `variant` names that icon;
+ * `shownAs` is the name the calculator's app list shows, which is how NumFlash recognises it.
+ */
+export const LAUNCHERS = {
+  'NumPlay.nwa': {
+    variant: 'NumPlay', shownAs: 'NumPlay',
+    tagline: 'Every NumPlay game in one app',
+  },
+  'NumPlay-Invisible.nwa': {
+    variant: 'NumPlay-Invisible', shownAs: ' ',
+    note: 'NumPlay in disguise: a blank white icon with no name, so it looks like an empty spot on the calculator’s home screen. It is the same app with the same saves.',
+  },
+  'NumPlay-Matrices.nwa': {
+    variant: 'NumPlay-Matrices', shownAs: 'Matrices',
+    note: 'NumPlay in disguise: it shows up as a math app called “Matrices”. It is the same app with the same saves.',
+  },
+  'NumPlay-French.nwa': {
+    variant: 'NumPlay', shownAs: 'NumPlay',
+    tagline: 'NumPlay in French',
+  },
+  'NumPlay-Chinese.nwa': {
+    variant: 'NumPlay', shownAs: 'NumPlay',
+    tagline: 'NumPlay in Chinese',
+  },
+  'NumPlay-Upsilon.nwa': {
+    variant: 'NumPlay', shownAs: 'NumPlay',
+    tagline: 'Only for calculators running Upsilon (N0110/N0115)',
+  },
 };
 
-// Other versions of NumPlay. Same app, same saves.
-export const VARIANT_INFO = {
-  'NumPlay-Invisible.nwa': 'NumPlay in disguise: a blank white icon with no name, so it looks like an empty spot on the calculator’s home screen. It is the same app with the same saves.',
-  'NumPlay-Matrices.nwa': 'NumPlay in disguise: it shows up as a math app called “Matrices”. It is the same app with the same saves.',
-  'NumPlay-French.nwa': 'NumPlay in French (same app, same saves).',
-  'NumPlay-Chinese.nwa': 'NumPlay in Chinese (same app, same saves).',
-  'NumPlay-Upsilon.nwa': 'Only for calculators running Upsilon (N0110/N0115): the 14 games that fit its memory.',
-};
-// the two the user asked to flag with an (i) button
-export const DISGUISED = new Set(['NumPlay-Invisible.nwa', 'NumPlay-Matrices.nwa']);
+export const isNumPlayVariant = (name) => /^NumPlay-.+\.nwa$/i.test(String(name));
+export const launcherFor = (name) => LAUNCHERS[name] || null;
 
-export const isNumPlayVariant = (name) => /^NumPlay-.+\.nwa$/i.test(name);
 const BIG_SET = new Set(BIG_ORDER.map((n) => n.toLowerCase()));
 
 /** 'big': takes the whole extra-apps area (NumPlay, its versions, big games). 'small': can go next to others. */
@@ -51,20 +67,8 @@ export function homeBig(assets) {
 }
 
 // ---- saves -------------------------------------------------------------------------------------
-// Python scripts NumPlay's games keep their progress in (from each game's source: COPY_NAME).
-export const SAVE_FILES = {
-  'numplay_saves.py': { title: 'NumPlay', asset: 'NumPlay.nwa' },
-  'celeste_saves.py': { title: 'Celeste', asset: 'Celeste.nwa' },
-  'champion_saves.py': { title: 'Champion Island', asset: 'ChampionIsland.nwa' },
-  'hollowknight_saves.py': { title: 'Hollow Knight', asset: 'HollowKnight.nwa' },
-  'undertale_saves.py': { title: 'Undertale', asset: 'Undertale.nwa' },
-  'finalearth2_saves.py': { title: 'The Final Earth 2', asset: 'FinalEarth2.nwa' },
-  'numpowder_saves.py': { title: 'NumPowder', asset: 'NumPowder.nwa' },
-  'numblocks_saves.py': { title: 'NumBlocks', asset: 'NumBlocks.nwa' },
-};
-// Scripts that come with every calculator.
+// Python scripts that come with every calculator.
 export const DEFAULT_SCRIPTS = new Set(['mandelbrot.py', 'polynomial.py', 'parabola.py', 'squares.py']);
 
-export const saveInfo = (fileName) => SAVE_FILES[fileName.toLowerCase()] || null;
 /** Which calculator records NumFlash backs up: Python scripts, except the ones every calculator has. */
-export const isBackupName = (name) => /\.py$/i.test(name) && !DEFAULT_SCRIPTS.has(name.toLowerCase());
+export const isBackupName = (name) => /\.py$/i.test(String(name)) && !DEFAULT_SCRIPTS.has(String(name).toLowerCase());

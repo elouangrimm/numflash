@@ -1,0 +1,110 @@
+name: Sync NumPlay Assets
+
+on:
+  schedule:
+    - cron: '0 6 * * 1,3,5' # Runs Mon, Wed, and Fri at 06:00 UTC
+  workflow_dispatch:        # Allows you to manually trigger it anytime from GitHub
+
+permissions:
+  contents: write           # Required to commit updated assets back to your repo
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout your repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Checkout upstream game metadata & ld
+        uses: actions/checkout@v4
+        with:
+          repository: Mason363/NumPlay
+          ref: main
+          path: _source_assets
+          sparse-checkout: |
+            /games/games.json
+          sparse-checkout-cone-mode: false
+
+      - name: Checkout upstream generated game kit
+        uses: actions/checkout@v4
+        with:
+          repository: Mason363/NumPlay
+          ref: kit
+          path: _upstream_kit
+          # Only what NumFlash shows: the catalogue, the game icons and the launcher icons.
+          # The kit's games/*.o.gz, ports/, thumbs/ and per-language builds are not needed here.
+          sparse-checkout: |
+            /kit.json
+            /icons/
+            /variants/
+          sparse-checkout-cone-mode: false
+
+      - name: Assemble and verify assets
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          # NumFlash is a static site served from the repository root (Vercel), so the synced
+          # files go where the app fetches them from: kit/ for the catalogue and icons,
+          # games/ for the save-script list.
+          rm -rf kit games
+          mkdir -p kit/icons kit/variants games
+
+          cp _upstream_kit/kit.json kit/kit.json
+          cp -a _upstream_kit/icons/. kit/icons/
+          cp -a _upstream_kit/variants/. kit/variants/
+          cp _source_assets/games/games.json games/games.json
+
+          echo "==> Verifying critical asset integrity..."
+
+          # List core files that must exist and not be empty. The launcher's own icon lives in
+          # variants/ (it is not a game, so kit/icons/ has no NumPlay.png).
+          CRITICAL_FILES=(
+            "kit/kit.json"
+            "kit/variants/NumPlay.png"
+            "games/games.json"
+          )
+
+          for file in "${CRITICAL_FILES[@]}"; do
+            if [ ! -s "$file" ]; then
+              echo "❌ Error: Required asset is missing or empty -> $file"
+              exit 1
+            else
+              echo "✓ Verified: $file"
+            fi
+          done
+
+          # Every game the catalogue lists must have the icon the app asks for, or the
+          # library would show a blank tile.
+          MISSING=0
+          while IFS= read -r id; do
+            if [ ! -s "kit/icons/$id.png" ]; then
+              echo "❌ Error: kit.json lists '$id' but kit/icons/$id.png is missing"
+              MISSING=1
+            fi
+          done < <(node -e 'for (const g of require("./kit/kit.json").games) if (g.icon) console.log(g.id)')
+
+          [ "$MISSING" -eq 0 ] || exit 1
+          echo "✓ Verified: every game icon in kit.json is present"
+
+          # The JSON both files must parse, since the app trusts them at load time.
+          node -e 'const k=require("./kit/kit.json"); if(!Array.isArray(k.games)||!k.games.length) throw new Error("kit.json has no games"); console.log("✓ kit.json:", k.games.length, "games, version", k.version)'
+          node -e 'const g=require("./games/games.json"); if(!Array.isArray(g)||!g.length) throw new Error("games.json has no games"); console.log("✓ games.json:", g.length, "games")'
+
+          echo "==> All critical assets verified successfully!"
+
+      - name: Commit and push changes if any
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kit/ games/
+
+          # Check if there are actual changes to commit
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "No asset changes detected."
+          else
+            git commit -m "chore: auto-sync and verify latest NumPlay assets [skip ci]"
+            git push
+          fi

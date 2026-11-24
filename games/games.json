@@ -1,0 +1,2211 @@
+[
+  {
+    "id": "numdash",
+    "rank": 4,
+    "title": "NumDash",
+    "tagline": "Jump to the beat",
+    "credit": null,
+    "top": "0x3D6BFF",
+    "bottom": "0x14124F",
+    "accent": "0x35C759",
+    "records": [
+      "numdash.nds",
+      "numdash.ndd",
+      "numdash1.ndl",
+      "numdash2.ndl",
+      "numdash3.ndl"
+    ],
+    "shots": [
+      "docs/screenshots/menu.png"
+    ],
+    "repo": "https://github.com/Mason363/NumDash",
+    "reset": [
+      "numdash.nds"
+    ],
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "crossyroad",
+    "rank": 6,
+    "title": "Crossy Road",
+    "tagline": "Hop, dodge, survive",
+    "credit": null,
+    "top": "0x45B649",
+    "bottom": "0x10421C",
+    "accent": "0xFF8A1F",
+    "records": [
+      "crossyroad.sav"
+    ],
+    "shots": [
+      "screenshots/title.png"
+    ],
+    "repo": "https://github.com/Mason363/CrossyWorks",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "numblocks",
+    "rank": 1,
+    "title": "NumBlocks",
+    "tagline": "Mine, craft, survive",
+    "credit": "Inspired by Minecraft, not affiliated with Mojang",
+    "top": "0x5D9C3A",
+    "bottom": "0x2E2116",
+    "accent": "0x7FCC4A",
+    "records": [
+      "numblocks.cfg",
+      "nb1.nbw",
+      "nb1r*",
+      "nb2.nbw",
+      "nb2r*",
+      "nb3.nbw",
+      "nb3r*",
+      "nb4.nbw",
+      "nb4r*",
+      "nb5.nbw",
+      "nb5r*",
+      "nb6.nbw",
+      "nb6r*",
+      "nb7.nbw",
+      "nb7r*",
+      "nb8.nbw",
+      "nb8r*",
+      "nb9.nbw",
+      "nb9r*"
+    ],
+    "reset": [
+      "nb1.nbw",
+      "nb1r*",
+      "nb2.nbw",
+      "nb2r*",
+      "nb3.nbw",
+      "nb3r*",
+      "nb4.nbw",
+      "nb4r*",
+      "nb5.nbw",
+      "nb5r*",
+      "nb6.nbw",
+      "nb6r*",
+      "nb7.nbw",
+      "nb7r*",
+      "nb8.nbw",
+      "nb8r*",
+      "nb9.nbw",
+      "nb9r*"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "NumBlocks.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/numblocks",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "numdrive",
+    "rank": 2,
+    "title": "NumDrive",
+    "tagline": "Drive, flip, finish",
+    "credit": null,
+    "top": "0x35A8F0",
+    "bottom": "0x123A63",
+    "accent": "0xFFB020",
+    "records": [
+      "drivemad.sav"
+    ],
+    "shots": [
+      "docs/shot1.png"
+    ],
+    "repo": "https://github.com/Mason363/NumDrive",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "balatro",
+    "rank": 3,
+    "title": "Balatro",
+    "tagline": "Poker hands, wild jokers",
+    "credit": null,
+    "top": "0xFE5F55",
+    "bottom": "0x1E2A2C",
+    "accent": "0x009DFF",
+    "records": [
+      "balatro.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/balatro",
+    "ports": [
+      "sdl",
+      "web",
+      "ti84ce",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "buckshot",
+    "rank": 5,
+    "title": "Buckshot Roulette",
+    "tagline": "You, the Dealer, one shotgun",
+    "credit": null,
+    "top": "0x4A2A26",
+    "bottom": "0x0E0A09",
+    "accent": "0xD83A2E",
+    "records": [
+      "buckshot.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/buckshot",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "blockblast",
+    "rank": 8,
+    "title": "Block Blast",
+    "tagline": "Fit the blocks, blast the lines",
+    "credit": "Based on Block Blast! by Hungry Studio",
+    "top": "0x516FC5",
+    "bottom": "0x1A264C",
+    "accent": "0xFBD008",
+    "colors": 16,
+    "records": [
+      "blockblast.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "BlockBlast.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/blockblast",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "suika",
+    "rank": 9,
+    "title": "Suika Game",
+    "tagline": "Merge the fruit into a watermelon",
+    "credit": "Based on Suika Game by Aladdin X",
+    "top": "0xF2C46A",
+    "bottom": "0x9A5A22",
+    "accent": "0x6CC530",
+    "colors": 16,
+    "records": [
+      "suika.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "SuikaGame.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/suika",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "portal",
+    "rank": 7,
+    "title": "Portal Returns",
+    "tagline": "Think with portals",
+    "credit": null,
+    "top": "0x4A4952",
+    "bottom": "0x1B1A20",
+    "accent": "0x1C83E0",
+    "records": [
+      "portal.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/portal",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "tetris",
+    "rank": 10,
+    "title": "Tetris",
+    "tagline": "Stack and clear lines",
+    "credit": "By Tatone26, from All the Apps",
+    "top": "0x8A4DFF",
+    "bottom": "0x1E0B45",
+    "accent": "0xFF4FA3",
+    "records": [
+      "tetris.sav",
+      "tetris.set"
+    ],
+    "shots": [
+      "docs/shot1.png"
+    ],
+    "repo": "https://github.com/Tatone26/Numworks-games/tree/main/apps/tetris"
+  },
+  {
+    "id": "dinorun",
+    "rank": 17,
+    "title": "Chrome Dino",
+    "tagline": "Jump, duck, survive",
+    "credit": "Based on Chrome's dinosaur game by Google",
+    "top": "0xE5E5E5",
+    "bottom": "0x555555",
+    "accent": "0x71A050",
+    "records": [
+      "dinorun.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "ChromeDino.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/dinorun",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "doodlejump",
+    "rank": 11,
+    "title": "Doodle Jump",
+    "tagline": "Bounce as high as you can",
+    "credit": "Based on Doodle Jump by Lima Sky",
+    "top": "0xC8D84A",
+    "bottom": "0x4A7A22",
+    "accent": "0xF7F7F4",
+    "colors": 16,
+    "records": [
+      "doodlejump.sav",
+      "doodlejump_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/doodlejump",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "chess",
+    "rank": 15,
+    "title": "Chess",
+    "tagline": "Bots, puzzles, 2 players",
+    "credit": null,
+    "top": "0x7FA650",
+    "bottom": "0x22211E",
+    "accent": "0x81B64C",
+    "records": [
+      "numchess.sav"
+    ],
+    "shots": [
+      "docs/italian.png"
+    ],
+    "repo": "https://github.com/Mason363/NumChess",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "flappybird",
+    "rank": 13,
+    "title": "Flappy Bird",
+    "tagline": "Flap through the pipes",
+    "credit": "Inspired by Tatone26's All the Apps",
+    "top": "0x4EC0CA",
+    "bottom": "0x10474C",
+    "accent": "0xF8B733",
+    "records": [
+      "flappy.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "FlappyBird.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/flappybird",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "flappydunk",
+    "rank": 16,
+    "title": "Flappy Dunk",
+    "tagline": "Flap the ball down through every hoop",
+    "credit": "Based on Flappy Dunk by Voodoo",
+    "top": "0xFFA53D",
+    "bottom": "0xB8400F",
+    "accent": "0xFFE08A",
+    "colors": 16,
+    "records": [
+      "flappydunk.sav",
+      "flappydunk_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/flappydunk",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "towerblock",
+    "rank": 20,
+    "title": "Tower Blocks",
+    "tagline": "Stack the blocks as high as you can",
+    "credit": "Based on Tower Blocks by Steve Gardner",
+    "top": "0xD8C7E8",
+    "bottom": "0x6E7BA8",
+    "accent": "0xF2D27A",
+    "colors": 16,
+    "records": [
+      "towerblocks.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "TowerBlocks.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/towerblock",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "coreball",
+    "rank": 18,
+    "title": "Core Ball",
+    "tagline": "Stick every ball to the spinning core",
+    "credit": "Based on Core Ball by Yang Hao",
+    "top": "0x5A5A5A",
+    "bottom": "0x0A0A0A",
+    "accent": "0x1CB01A",
+    "colors": 8,
+    "records": [
+      "coreball.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "CoreBall.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/coreball",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "pacman",
+    "rank": 12,
+    "title": "Pac-Man",
+    "tagline": "Eat dots, dodge ghosts",
+    "credit": "Inspired by Tatone26's All the Apps",
+    "top": "0x2A2AE0",
+    "bottom": "0x05052A",
+    "accent": "0xFFD800",
+    "records": [
+      "pacman.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "PacMan.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/pacman",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "snake",
+    "rank": 19,
+    "title": "Snake",
+    "tagline": "Eat apples, grow long",
+    "credit": "Inspired by Tatone26's All the Apps",
+    "top": "0x5B9A36",
+    "bottom": "0x16330B",
+    "accent": "0x4E7CF6",
+    "records": [
+      "snake.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "Snake.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/snake",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "connectfour",
+    "rank": 24,
+    "title": "Connect Four",
+    "tagline": "Four in a row wins",
+    "credit": "Inspired by Tatone26's All the Apps",
+    "top": "0x2A66D0",
+    "bottom": "0x0A1F4A",
+    "accent": "0xF4C20D",
+    "records": [
+      "connect4.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "ConnectFour.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/connectfour",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "solitaire",
+    "rank": 29,
+    "title": "Solitaire",
+    "tagline": "The classic card game",
+    "credit": "Inspired by Tatone26's All the Apps",
+    "top": "0x34A249",
+    "bottom": "0x123F20",
+    "accent": "0x1A73E8",
+    "records": [
+      "solitaire.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "Solitaire.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/solitaire",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "g2048",
+    "rank": 23,
+    "title": "2048",
+    "tagline": "Slide, merge, reach 2048",
+    "credit": "Based on 2048 by Gabriele Cirulli",
+    "top": "0xC9A26B",
+    "bottom": "0x3C2E22",
+    "accent": "0xEDC22E",
+    "records": [
+      "g2048.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "2048.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/g2048",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "minesweeper",
+    "rank": 28,
+    "title": "Minesweeper",
+    "tagline": "Clear the field, flag the mines",
+    "credit": null,
+    "top": "0x6F7C8C",
+    "bottom": "0x1C222B",
+    "accent": "0xE0301E",
+    "records": [
+      "mines.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "Minesweeper.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/minesweeper",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "breakout",
+    "rank": 22,
+    "title": "Block Breaker",
+    "tagline": "Break every brick",
+    "credit": null,
+    "top": "0x3A3440",
+    "bottom": "0x0E0B10",
+    "accent": "0x5784E6",
+    "records": [
+      "breakout.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "BlockBreaker.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/breakout",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "twoplayer",
+    "rank": 14,
+    "title": "2 Players",
+    "tagline": "Pong and more, side by side",
+    "credit": null,
+    "top": "0xD33B3B",
+    "bottom": "0x172A72",
+    "accent": "0x2E7CF6",
+    "records": [
+      "twoplayer.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "colors": 16,
+    "app": "TwoPlayers.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/twoplayer",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "invaders",
+    "rank": 21,
+    "title": "Space Invaders",
+    "tagline": "Stop the invasion, one cannon",
+    "credit": "Based on Space Invaders by Taito",
+    "top": "0x2B2F4A",
+    "bottom": "0x05060C",
+    "accent": "0x3CF03C",
+    "colors": 4,
+    "records": [
+      "invaders.sav"
+    ],
+    "shots": [
+      "docs/card.png"
+    ],
+    "app": "SpaceInvaders.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/invaders",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "sudoku",
+    "rank": 27,
+    "title": "Sudoku",
+    "tagline": "Fill the grid, 1 to 9",
+    "credit": null,
+    "top": "0x3F67B5",
+    "bottom": "0x18243A",
+    "accent": "0x8EC5FF",
+    "colors": 3,
+    "records": [
+      "sudoku.sav"
+    ],
+    "shots": [
+      "docs/card.png"
+    ],
+    "app": "Sudoku.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/sudoku",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "uttt",
+    "rank": 25,
+    "title": "Ultimate Tic-Tac-Toe",
+    "tagline": "Tic-tac-toe in tic-tac-toe",
+    "credit": null,
+    "top": "0x2B3470",
+    "bottom": "0x10132A",
+    "accent": "0xFF4D6D",
+    "colors": 6,
+    "records": [
+      "uttt.sav"
+    ],
+    "shots": [
+      "docs/card.png"
+    ],
+    "app": "UltimateTicTacToe.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/uttt",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "sokoban",
+    "rank": 26,
+    "title": "Sokoban",
+    "tagline": "Push every box home",
+    "credit": "Levels: Microban by David W. Skinner",
+    "top": "0xA19555",
+    "bottom": "0x444024",
+    "accent": "0xFFB650",
+    "colors": 11,
+    "records": [
+      "sokoban.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "Sokoban.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/sokoban",
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "meowdoku",
+    "rank": 28,
+    "title": "Meowdoku",
+    "tagline": "One cat per row, column and color",
+    "credit": "Based on Meowdoku by Oakever Games",
+    "top": "0xF7A23B",
+    "bottom": "0x6B3E1E",
+    "accent": "0xFFD43B",
+    "colors": 16,
+    "records": [
+      "meowdoku.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "Meowdoku.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/meowdoku",
+    "default": false,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "retrogo",
+    "rank": 30,
+    "title": "Retro-Go",
+    "tagline": "Game Boy, NES and Sega games",
+    "credit": "Based on Retro-Go by ducalex",
+    "top": "0xE84B39",
+    "bottom": "0x1E1430",
+    "accent": "0x3199DC",
+    "records": [
+      "retrogo.cfg",
+      "rg_*"
+    ],
+    "reset": [
+      "rg_*"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "app": "RetroGo.nwa",
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/retrogo",
+    "default": false,
+    "roms": true,
+    "systems": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "ports": [
+      "sdl",
+      "nspire"
+    ]
+  },
+  {
+    "id": "celeste",
+    "rank": 2,
+    "title": "Celeste",
+    "tagline": "Climb the mountain",
+    "credit": "Based on Celeste by Maddy Makes Games",
+    "top": "0x5865C8",
+    "bottom": "0x161A3A",
+    "accent": "0xFF5A6E",
+    "colors": 16,
+    "records": [
+      "celeste.sav",
+      "celeste_saves.py"
+    ],
+    "shots": [
+      "docs/forsaken.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/celeste",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire"
+    ]
+  },
+  {
+    "id": "hollowknight",
+    "rank": 1,
+    "title": "Hollow Knight",
+    "tagline": "Explore Hallownest",
+    "credit": "Based on Hollow Knight by Team Cherry",
+    "top": "0x4C5E7E",
+    "bottom": "0x0B0F17",
+    "accent": "0xE8EEF5",
+    "colors": 16,
+    "heap": 20480,
+    "records": [
+      "hk1.sav",
+      "hk2.sav",
+      "hk3.sav",
+      "hk4.sav",
+      "hollowknight_saves.py"
+    ],
+    "shots": [
+      "docs/kingspass.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/hollowknight",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "hkfungal",
+    "rank": 48,
+    "title": "Hollow Knight: Fungal Wastes",
+    "tagline": "Hallownest past Greenpath",
+    "credit": "Based on Hollow Knight by Team Cherry",
+    "top": "0x35606B",
+    "bottom": "0x0A1418",
+    "accent": "0xE8EEF5",
+    "colors": 16,
+    "heap": 20480,
+    "records": [
+      "hk1.sav",
+      "hk2.sav",
+      "hk3.sav",
+      "hk4.sav",
+      "hollowknight_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png",
+      "docs/lords.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/hkfungal",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "undertale",
+    "rank": 3,
+    "title": "Undertale",
+    "tagline": "Fall into the Underground",
+    "credit": "Based on Undertale by Toby Fox",
+    "top": "0x3A3A46",
+    "bottom": "0x050506",
+    "accent": "0xE8241C",
+    "colors": 16,
+    "records": [
+      "undertale.sav",
+      "utresume.sav",
+      "utconfig.sav",
+      "undertale_saves.py"
+    ],
+    "reset": [
+      "undertale.sav",
+      "utresume.sav",
+      "undertale_saves.py"
+    ],
+    "shots": [
+      "docs/flowers.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/undertale",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "deltarune",
+    "rank": 40,
+    "title": "Deltarune",
+    "tagline": "Chapter 1: into the Dark World",
+    "credit": "Based on Deltarune by Toby Fox",
+    "top": "0x2A1E46",
+    "bottom": "0x050308",
+    "accent": "0x2BD9F5",
+    "colors": 16,
+    "records": [
+      "deltarune.sav",
+      "drresume.sav",
+      "drconfig.sav",
+      "deltarune_saves.py"
+    ],
+    "reset": [
+      "deltarune.sav",
+      "drresume.sav",
+      "deltarune_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/deltarune",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "championisland",
+    "rank": 24,
+    "title": "Champion Island",
+    "tagline": "Seven sports, one island",
+    "credit": "Based on Google's Champion Island Games",
+    "top": "0x3FA9F5",
+    "bottom": "0x15507A",
+    "accent": "0xF5B83D",
+    "colors": 16,
+    "heap": 24576,
+    "records": [
+      "champion.sav",
+      "champion_saves.py"
+    ],
+    "shots": [
+      "docs/pingpong.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/championisland",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire"
+    ]
+  },
+  {
+    "id": "finalearth2",
+    "rank": 25,
+    "title": "The Final Earth 2",
+    "tagline": "Build a city in space",
+    "credit": "Based on the game by Florian van Strien",
+    "top": "0x4B3B8F",
+    "bottom": "0x140F33",
+    "accent": "0x6EDC5A",
+    "colors": 16,
+    "records": [
+      "finalearth2.sav",
+      "fe2meta.dat",
+      "finalearth2_saves.py"
+    ],
+    "shots": [
+      "docs/city.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/finalearth2",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "numpowder",
+    "rank": 18,
+    "title": "NumPowder",
+    "tagline": "Sand, water, fire and more",
+    "credit": "Inspired by The Powder Toy",
+    "top": "0xC9A15A",
+    "bottom": "0x3B2A12",
+    "accent": "0x3C8DFF",
+    "colors": 16,
+    "heap": 53000,
+    "records": [
+      "numpowder.cfg",
+      "numpowder.sav",
+      "numpowder1.sav",
+      "numpowder2.sav",
+      "numpowder3.sav",
+      "numpowder4.sav",
+      "numpowder_saves.py"
+    ],
+    "reset": [
+      "numpowder.cfg",
+      "numpowder.sav",
+      "numpowder_saves.py"
+    ],
+    "shots": [
+      "docs/sand_water.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/numpowder",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "subway",
+    "rank": 6,
+    "title": "Subway Surfers",
+    "tagline": "Dodge the trains",
+    "credit": "Based on Subway Surfers by SYBO and Kiloo",
+    "top": "0x3A8FD8",
+    "bottom": "0x173A5E",
+    "accent": "0xFFC93C",
+    "colors": 16,
+    "heap": 101920,
+    "records": [
+      "subway.sav",
+      "subway_saves.py"
+    ],
+    "shots": [
+      "docs/run.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/subway",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "fnaf",
+    "rank": 16,
+    "title": "Five Nights at Freddy's",
+    "tagline": "Survive five nights",
+    "credit": "Based on the game by Scott Cawthon",
+    "top": "0x4A3A30",
+    "bottom": "0x0A0806",
+    "accent": "0xD8A93A",
+    "colors": 16,
+    "records": [
+      "fnaf.sav",
+      "fnafres.sav",
+      "fnaf_saves.py"
+    ],
+    "shots": [
+      "docs/office.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "ti84ce",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "doom",
+    "rank": 13,
+    "title": "Doom",
+    "tagline": "Rip and tear",
+    "credit": "Based on Doom by id Software",
+    "top": "0x6B4A2E",
+    "bottom": "0x1A0F08",
+    "accent": "0xD8261C",
+    "colors": 16,
+    "heap": 20480,
+    "records": [
+      "doomsav0.dsg",
+      "doomsav1.dsg",
+      "doomsav2.dsg",
+      "doomsav3.dsg",
+      "doomsav4.dsg",
+      "doomsav5.dsg",
+      "doomres.sav",
+      "doom.cfg",
+      "doom_saves.py"
+    ],
+    "reset": [
+      "doomsav0.dsg",
+      "doomsav1.dsg",
+      "doomsav2.dsg",
+      "doomsav3.dsg",
+      "doomsav4.dsg",
+      "doomsav5.dsg",
+      "doomres.sav",
+      "doom_saves.py"
+    ],
+    "shots": [
+      "docs/hangar.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/doom",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "isaac",
+    "rank": 20,
+    "title": "The Binding of Isaac",
+    "tagline": "Cry through the basement",
+    "credit": "Based on the game by Edmund McMillen",
+    "top": "0x7A5A44",
+    "bottom": "0x23170F",
+    "accent": "0xE04848",
+    "colors": 16,
+    "records": [
+      "isaac.sav",
+      "isaacrun.sav",
+      "isaac_saves.py"
+    ],
+    "shots": [
+      "docs/basement.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/isaac",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "hillclimb",
+    "rank": 21,
+    "title": "Hill Climb Racing",
+    "tagline": "Drive up, don't flip",
+    "credit": "Based on Hill Climb Racing by Fingersoft",
+    "top": "0x5BBEF0",
+    "bottom": "0x2D5A1A",
+    "accent": "0xE53935",
+    "colors": 16,
+    "heap": 32768,
+    "records": [
+      "hillclimb.sav",
+      "hillclimb_saves.py"
+    ],
+    "shots": [
+      "docs/countryside.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/hillclimb",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "pvz",
+    "rank": 9,
+    "title": "Plants vs. Zombies",
+    "tagline": "Plant your lawn",
+    "credit": "Based on the game by PopCap Games",
+    "top": "0x6CC04A",
+    "bottom": "0x1F4A17",
+    "accent": "0xFFE040",
+    "colors": 16,
+    "records": [
+      "pvz.sav",
+      "pvzlevel.sav",
+      "pvz_saves.py"
+    ],
+    "shots": [
+      "docs/day.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/pvz",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "sonic",
+    "rank": 19,
+    "title": "Sonic the Hedgehog",
+    "tagline": "Run through six zones",
+    "credit": "Based on the game by Sonic Team",
+    "top": "0x2E6FE0",
+    "bottom": "0x0E2766",
+    "accent": "0xFFD000",
+    "colors": 16,
+    "records": [
+      "sonic.sav",
+      "sonic_saves.py"
+    ],
+    "shots": [
+      "docs/ghz.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/sonic",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "cookieclicker",
+    "rank": 27,
+    "title": "Cookie Clicker",
+    "tagline": "Bake billions of cookies",
+    "credit": "Based on Cookie Clicker by Orteil",
+    "top": "0x4E6E9E",
+    "bottom": "0x1A2438",
+    "accent": "0xD9A35A",
+    "colors": 16,
+    "records": [
+      "cookieclicker.sav",
+      "cookieclicker_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/cookieclicker",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "leveldevil",
+    "rank": 26,
+    "title": "Level Devil",
+    "tagline": "Run to the door",
+    "credit": "Based on Level Devil by Unept",
+    "top": "0xF2A33C",
+    "bottom": "0x6E3A12",
+    "accent": "0xE8402A",
+    "colors": 16,
+    "records": [
+      "leveldevil.sav",
+      "leveldevil_saves.py"
+    ],
+    "shots": [
+      "docs/title.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/leveldevil",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "jetpackjoyride",
+    "rank": 7,
+    "title": "Jetpack Joyride",
+    "tagline": "Fly Barry through the lab",
+    "credit": "Based on Jetpack Joyride by Halfbrick",
+    "top": "0x2C4A6E",
+    "bottom": "0x17283D",
+    "accent": "0xF2B33D",
+    "colors": 16,
+    "records": [
+      "jetpackjoyride.sav",
+      "jetpackjoyride_saves.py"
+    ],
+    "shots": [
+      "docs/title.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/jetpackjoyride",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "stickmanhook",
+    "rank": 11,
+    "title": "Stickman Hook",
+    "tagline": "Swing from hook to hook",
+    "credit": "Based on Stickman Hook by Madbox",
+    "top": "0x8A5CC8",
+    "bottom": "0x3E2C8A",
+    "accent": "0xE8303A",
+    "colors": 16,
+    "records": [
+      "stickmanhook.sav",
+      "stickmanhook_saves.py"
+    ],
+    "shots": [
+      "docs/title.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/stickmanhook",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "donkeykong",
+    "rank": 17,
+    "title": "Donkey Kong",
+    "tagline": "Climb the girders and save Pauline",
+    "credit": "Based on Donkey Kong by Nintendo",
+    "top": "0x2A1018",
+    "bottom": "0x0C0C14",
+    "accent": "0xE8406A",
+    "colors": 16,
+    "records": [
+      "donkeykong.sav",
+      "donkeykong_saves.py"
+    ],
+    "shots": [
+      "docs/title.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/donkeykong",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "dune",
+    "rank": 12,
+    "title": "Dune",
+    "tagline": "Roll down the dunes and fly over the line",
+    "credit": "Based on Dune! by Team Lava",
+    "top": "0x8FC8E8",
+    "bottom": "0x3E6A2A",
+    "accent": "0xF2C230",
+    "colors": 16,
+    "records": [
+      "dune.sav",
+      "dune_saves.py"
+    ],
+    "shots": [
+      "docs/title.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/dune",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "monkeymart",
+    "rank": 8,
+    "title": "Monkey Mart",
+    "tagline": "Run a grocery mart as a monkey",
+    "credit": "Based on Monkey Mart by TinyDobbins",
+    "top": "0x7DD86A",
+    "bottom": "0x2E8A3A",
+    "accent": "0xF2C230",
+    "colors": 16,
+    "records": [
+      "monkeymart.sav",
+      "monkeymart_saves.py"
+    ],
+    "shots": [
+      "docs/title.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/monkeymart",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "tombofthemask",
+    "rank": 10,
+    "title": "Tomb of the Mask",
+    "tagline": "Dash through the tomb ahead of the lava",
+    "credit": "Based on Tomb of the Mask by Playgendary",
+    "top": "0x3A1A78",
+    "bottom": "0x0C0620",
+    "accent": "0xFFF600",
+    "colors": 16,
+    "records": [
+      "tombofthemask.sav",
+      "tombofthemask_saves.py"
+    ],
+    "shots": [
+      "docs/title.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/tombofthemask",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "uno",
+    "rank": 14,
+    "title": "UNO",
+    "tagline": "Match the cards, shout UNO",
+    "credit": "Based on UNO by Mattel",
+    "top": "0x1F6B4A",
+    "bottom": "0x0B3324",
+    "accent": "0xE53935",
+    "colors": 16,
+    "records": [
+      "uno.sav",
+      "uno_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/uno",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "fnf",
+    "rank": 4,
+    "title": "Friday Night Funkin'",
+    "tagline": "Win the rap battles, note by note",
+    "credit": "Based on Friday Night Funkin' by the Funkin' Crew",
+    "top": "0x3A1F5D",
+    "bottom": "0x140A24",
+    "accent": "0xF9393F",
+    "colors": 16,
+    "records": [
+      "fnf.sav",
+      "fnf_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/fnf",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "angrybirds",
+    "rank": 5,
+    "title": "Angry Birds",
+    "tagline": "Fling the birds at the pigs",
+    "credit": "Based on Angry Birds by Rovio",
+    "top": "0x8FD3F4",
+    "bottom": "0x3D7A24",
+    "accent": "0xE0262B",
+    "colors": 16,
+    "heap": 65536,
+    "records": [
+      "angrybirds.sav",
+      "angrybirds_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/angrybirds",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "numvisuals",
+    "rank": 31,
+    "title": "NumVisuals",
+    "tagline": "Backgrounds, clocks, timers",
+    "credit": null,
+    "top": "0x7A2BFF",
+    "bottom": "0x1B0B3A",
+    "accent": "0xFF3E8A",
+    "colors": 48,
+    "records": [
+      "numvisuals.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/numvisuals",
+    "default": false,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "polytrack",
+    "rank": 23,
+    "title": "PolyTrack",
+    "tagline": "Time trials on 17 low-poly tracks",
+    "credit": "Based on PolyTrack by Kodub",
+    "top": "0x28346A",
+    "bottom": "0x112052",
+    "accent": "0xB3C1FF",
+    "colors": 16,
+    "records": [
+      "polytrack.sav",
+      "polytrack_saves.py",
+      "polytrack_ghosts.sav"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/polytrack",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "paperclips",
+    "rank": 28,
+    "title": "Universal Paperclips",
+    "tagline": "Turn everything into paperclips",
+    "credit": "Based on Universal Paperclips by Frank Lantz",
+    "top": "0x8E96A3",
+    "bottom": "0x24282F",
+    "accent": "0xE9EDF3",
+    "colors": 16,
+    "records": [
+      "paperclips.sav",
+      "paperclips_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/paperclips",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "badtime",
+    "rank": 29,
+    "title": "Bad Time Simulator",
+    "tagline": "Dodge Sans' 24 attacks",
+    "credit": "Inspired by Bad Time Simulator by jcw87 and Undertale by Toby Fox",
+    "top": "0x2A1018",
+    "bottom": "0x050306",
+    "accent": "0xFF2020",
+    "colors": 16,
+    "records": [
+      "badtime.sav",
+      "badtime_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/badtime",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "mahjong",
+    "rank": 15,
+    "title": "Mahjong",
+    "tagline": "Match free tiles, clear the board",
+    "credit": "Layouts from KMahjongg",
+    "top": "0x23774D",
+    "bottom": "0x0E3524",
+    "accent": "0xFFC93C",
+    "colors": 16,
+    "records": [
+      "mahjong.sav",
+      "mahjong_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/mahjong",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "rider",
+    "rank": 30,
+    "title": "Rider",
+    "tagline": "Ride, flip, land on both wheels",
+    "credit": "Inspired by Rider by Ketchapp",
+    "top": "0x1E3436",
+    "bottom": "0x0C1517",
+    "accent": "0x00E8EB",
+    "colors": 16,
+    "records": [
+      "rider.sav",
+      "rider_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/rider",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "snowrider",
+    "rank": 31,
+    "title": "Snow Rider 3D",
+    "tagline": "Sled down the endless slope",
+    "credit": "Based on Snow Rider 3D",
+    "top": "0x8CC8F0",
+    "bottom": "0x2A4A6E",
+    "accent": "0xD8343A",
+    "colors": 16,
+    "records": [
+      "snowrider.sav",
+      "snowrider_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/snowrider",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "templerun",
+    "rank": 32,
+    "title": "Temple Run",
+    "tagline": "Run from the temple, turn, jump, slide",
+    "credit": "Based on Temple Run by Imangi Studios",
+    "top": "0x6FA6D2",
+    "bottom": "0x2B4A30",
+    "accent": "0xFFD21E",
+    "colors": 16,
+    "records": [
+      "templerun.sav",
+      "templerun_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/templerun",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "fnaf2",
+    "rank": 33,
+    "title": "Five Nights at Freddy's 2",
+    "tagline": "Survive the new pizzeria",
+    "credit": "Based on the game by Scott Cawthon",
+    "top": "0x3A2C46",
+    "bottom": "0x0A0610",
+    "accent": "0xE04A3A",
+    "colors": 16,
+    "records": [
+      "fnaf2.sav",
+      "fnaf2res.sav",
+      "fnaf2_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf2",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "fnaf3",
+    "rank": 35,
+    "title": "Five Nights at Freddy's 3",
+    "tagline": "Survive Fazbear's Fright",
+    "credit": "Based on the game by Scott Cawthon",
+    "top": "0x2E3A22",
+    "bottom": "0x080C06",
+    "accent": "0x8FBF4A",
+    "colors": 16,
+    "records": [
+      "fnaf3.sav",
+      "fnaf3res.sav",
+      "fnaf3_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf3",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "fnaf4",
+    "rank": 36,
+    "title": "Five Nights at Freddy's 4",
+    "tagline": "Survive the bedroom",
+    "credit": "Based on the game by Scott Cawthon",
+    "top": "0x1E2638",
+    "bottom": "0x06080E",
+    "accent": "0x7A8FC8",
+    "colors": 16,
+    "records": [
+      "fnaf4.sav",
+      "fnaf4res.sav",
+      "fnaf4_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf4",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "fnafworld",
+    "rank": 41,
+    "title": "FNAF World",
+    "tagline": "Battle through the world",
+    "credit": "Based on the game by Scott Cawthon",
+    "top": "0x2A6AC8",
+    "bottom": "0x0C2A16",
+    "accent": "0x8CD25A",
+    "colors": 16,
+    "records": [
+      "fnafw1.sav",
+      "fnafw2.sav",
+      "fnafw3.sav",
+      "fnafw_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/fnafworld",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire"
+    ]
+  },
+  {
+    "id": "famidash",
+    "rank": 34,
+    "title": "Famidash",
+    "tagline": "Geometry Dash for the NES: 173 levels",
+    "credit": "Based on Famidash by TFDSoft",
+    "top": "0x3032EC",
+    "bottom": "0x101E74",
+    "accent": "0x4CD020",
+    "colors": 16,
+    "records": [
+      "famidash.sav",
+      "famidash_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/famidash",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "clashroyale",
+    "rank": 37,
+    "title": "Clash Royale",
+    "tagline": "Knock down the towers",
+    "credit": "Based on the game by Supercell",
+    "top": "0x2E5CB8",
+    "bottom": "0x0C1A3C",
+    "accent": "0xFFC832",
+    "colors": 16,
+    "records": [
+      "clashroyale.sav",
+      "crresume.sav",
+      "clashroyale_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/clashroyale",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "catninja",
+    "rank": 38,
+    "title": "Cat Ninja",
+    "tagline": "Wall jumps, traps and 50 crystals",
+    "credit": "Based on Cat Ninja by Richman Stewart",
+    "top": "0x7B3FC4",
+    "bottom": "0x2A1450",
+    "accent": "0xE473EE",
+    "colors": 16,
+    "records": [
+      "catninja.sav",
+      "catninja_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/catninja",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "kingdomrush",
+    "rank": 39,
+    "title": "Kingdom Rush",
+    "tagline": "Defend the realm with towers",
+    "credit": "Based on the game by Ironhide Game Studio",
+    "top": "0x4E7A22",
+    "bottom": "0x1A2A0A",
+    "accent": "0xF0B428",
+    "colors": 16,
+    "records": [
+      "kingdomrush.sav",
+      "kingdomrush_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/kingdomrush",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "mrbullet",
+    "rank": 42,
+    "title": "Mr Bullet",
+    "tagline": "Bounce the bullets, get the spies",
+    "credit": "Based on Mr Bullet by Lion Studios",
+    "top": "0x2AD4FF",
+    "bottom": "0x4B5459",
+    "accent": "0xE8392F",
+    "colors": 16,
+    "heap": 90112,
+    "records": [
+      "mrbullet.sav",
+      "mrbullet_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/mrbullet",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "numpico",
+    "rank": 43,
+    "title": "NumPico",
+    "tagline": "Your own PICO-8 carts",
+    "credit": "Plays PICO-8 carts with femto8 by Ben Baker",
+    "top": "0x29ADFF",
+    "bottom": "0x1D2B53",
+    "accent": "0xFF004D",
+    "colors": 16,
+    "heap": 49152,
+    "records": [
+      "numpico.cfg",
+      "p8_*"
+    ],
+    "reset": [
+      "p8_*"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/numpico",
+    "default": false,
+    "xl": true,
+    "carts": true,
+    "ports": [
+      "sdl"
+    ]
+  },
+  {
+    "id": "motox3m",
+    "rank": 44,
+    "title": "Moto X3M",
+    "tagline": "Flip the bike, beat the clock",
+    "credit": "Based on Moto X3M by Madpuffers",
+    "top": "0xF0B040",
+    "bottom": "0x10304A",
+    "accent": "0x2A9AD8",
+    "colors": 16,
+    "records": [
+      "motox3m.sav",
+      "motox3m_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/motox3m",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "amongus",
+    "rank": 45,
+    "title": "Among Us",
+    "tagline": "Find the Impostor, or be one",
+    "credit": "Based on Among Us by Innersloth",
+    "top": "0x1E2C4A",
+    "bottom": "0x0A0E1A",
+    "accent": "0xC51111",
+    "colors": 16,
+    "records": [
+      "amongus.sav",
+      "amongus.set",
+      "amongus_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/amongus",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "imposter",
+    "rank": 46,
+    "title": "Imposter",
+    "tagline": "One of you doesn't know the word",
+    "credit": null,
+    "top": "0x292C62",
+    "bottom": "0x080C20",
+    "accent": "0xFFC83A",
+    "colors": 16,
+    "records": [
+      "imposter.sav",
+      "imposter_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/imposter",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg",
+      "ti84ce"
+    ]
+  },
+  {
+    "id": "fourplayer",
+    "rank": 47,
+    "title": "2 3 4 Players",
+    "tagline": "One key each, 14 party games",
+    "credit": "Inspired by 2 3 4 Player Games by JindoBlu",
+    "top": "0x2B2452",
+    "bottom": "0x100D22",
+    "accent": "0xFFC93C",
+    "colors": 16,
+    "records": [
+      "fourplayer.sav",
+      "fourplayer_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/fourplayer",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire",
+      "casio-cg"
+    ]
+  },
+  {
+    "id": "circloo",
+    "rank": 49,
+    "title": "circloO",
+    "tagline": "Roll the ball, grow the circle",
+    "credit": "Based on circloO by Florian van Strien",
+    "top": "0xD89645",
+    "bottom": "0x563C1B",
+    "accent": "0xD89645",
+    "colors": 16,
+    "records": [
+      "circloo.sav",
+      "circloo_saves.py"
+    ],
+    "shots": [
+      "docs/shot.png"
+    ],
+    "repo": "https://github.com/Mason363/NumPlay/tree/main/games/circloo",
+    "default": false,
+    "xl": true,
+    "ports": [
+      "sdl",
+      "web",
+      "nspire"
+    ]
+  }
+]

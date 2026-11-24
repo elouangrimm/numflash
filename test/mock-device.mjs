@@ -22,6 +22,28 @@ export function makeMock({ log = [] } = {}) {
     ram: { base: RAM_START, data: new Uint8Array(0x50000) },
   };
   const put = (region, addr, bytes) => mem[region].data.set(bytes, addr - mem[region].base);
+
+  // Apps the calculator already has, as the installer leaves them: an .eadk_app_info header at the
+  // start of a sector, with the app's name further in. Used to check that NumFlash recognises what
+  // is on the calculator.
+  const installed = [];
+  function seedInstalled(names) {
+    installed.length = 0;
+    mem.external.data.fill(0xFF);
+    let addr = EXT_APPS_START;
+    for (const name of names) {
+      const nameOffset = 0x100, end = 0x4000;
+      // .eadk_app_info is 32 bytes: magic, api level, name offset, icon size, icon offset,
+      // entry point, app end, magic. readInstalledApps checks the magic at 0 and at 28.
+      put('external', addr, [...le32(0xDEC0BEBA), ...le32(3),
+        ...le32(nameOffset), ...le32(0), ...le32(0), ...le32(0), ...le32(end), ...le32(0xDEC0BEBA)]);
+      const bytes = new TextEncoder().encode(name);
+      put('external', addr + nameOffset, [...bytes, 0]);
+      installed.push({ address: addr, name });
+      addr += 65536;
+    }
+  }
+
   // kernel header (24 bytes)
   put('internal', 0x08000100, [...MAGIC_FW, ...str8('26.4.0', 8), ...str8('abcdef0', 8), ...MAGIC_FW]);
   // userland header
@@ -138,5 +160,5 @@ export function makeMock({ log = [] } = {}) {
       throw new Error('mock: class OUT ' + setup.request);
     },
   };
-  return { device, mem, st, log };
+  return { device, mem, st, log, seedInstalled, installed };
 }

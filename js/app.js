@@ -4,22 +4,20 @@ import { NwaApp, wasmReady, regionFromInfos } from './nwa/linker.js';
 import { installApps } from './nwa/installer.js';
 import { loadWasm, importWasmFile } from './wasm-loader.js';
 import { loadCatalog, clearStored, getAssetBytes, isStored, pruneStored, fmtSize } from './catalog.js';
-import { BIG_BYTES, TAGLINES, VARIANT_INFO, isNumPlayVariant, roleOf, homeBig, saveInfo } from './apps-meta.js';
+import { BIG_BYTES, isNumPlayVariant, launcherFor, roleOf, homeBig } from './apps-meta.js';
+import { loadKit, loadGames, infoFor, gameForSave, kitIcon, variantIcon, kitVersion, shownNameScore } from './kit.js';
 import * as saves from './saves.js';
 
 const $ = (id) => document.getElementById(id);
 const SEL_KEY = 'numflash.selection.v2';
 const SET_KEY = 'numflash.settings.v1';
-const META_KEY = 'numflash.meta.v1';      // icons/names read from files that are not in data/apps.json
 
 const settings = (() => { const d = { backup: true }; try { return { ...d, ...JSON.parse(localStorage.getItem(SET_KEY) || '{}') }; } catch { return d; } })();
 const saveSettings = () => { try { localStorage.setItem(SET_KEY, JSON.stringify(settings)); } catch { /* ignore */ } };
-let meta = {};
-try { meta = JSON.parse(localStorage.getItem(META_KEY) || '{}'); } catch { /* ignore */ }
 
 const S = {
   calc: null, cat: null,
-  apps: {},               // data/apps.json: real name + icon of every NumPlay file, read at build time
+  kit: null,              // upstream NumPlay kit: every game's name, tagline, icon and size
   big: null,              // the one big app that goes on the calculator
   smalls: [],             // small apps installed next to it
   own: [],                // files picked from this device
@@ -63,29 +61,42 @@ function closeOnBackdrop(dialog, canClose = () => true) {
 }
 
 // ---- names, icons, sizes -----------------------------------------------------------------------------
-const metaKey = (a) => `${S.cat ? S.cat.tag : ''}/${a.name}:${a.size}`;
 const queue = () => [S.big, ...S.smalls].filter(Boolean);
 const itemSize = (it) => it.app && it.app.size ? it.app.size : (it.kind === 'asset' ? it.asset.size : it.bytes.length);
 const roleOfItem = (it) => (it.kind === 'asset' ? roleOf(it.asset) : (it.bytes.length >= BIG_BYTES ? 'big' : 'small'));
 const fileName = (it) => (it.kind === 'asset' ? it.asset.name : it.label + '.nwa');
 
-/** { name, icon } for an item: what we linked now, else what we read from the file, else the build-time data. */
+/**
+ * Name, icon and blurb for an item, from upstream's kit (names, taglines, icons) plus NumPlay's own
+ * launcher list. Falls back to what the linker read out of the file for anything the kit doesn't
+ * know, which is only ever a file picked from this device.
+ */
 function look(it) {
-  const pre = it.kind === 'asset' ? S.apps[it.asset.name] : null;
-  const m = (it.kind === 'asset' ? meta[metaKey(it.asset)] : it.meta) || null;
+  const file = fileName(it);
+  const launcher = launcherFor(file);
+  const game = it.kind === 'asset' ? infoFor(it.asset.name) : null;
+  const linked = it.app || null;
+  const own = it.meta || null;
   return {
-    name: (it.app && it.app.name) || (m && m.name) || (pre && pre.name) || '',
-    icon: (it.app && it.app.iconUrl) || (m && m.icon) || (pre && pre.icon) || '',
+    name: (linked && linked.name) || (own && own.name) || (launcher && launcher.shownAs) || (game && game.title) || '',
+    icon: (linked && linked.iconUrl) || (own && own.icon) || (game && game.icon) || (launcher && variantIcon(launcher.variant)) || '',
+    tagline: (game && game.tagline) || (launcher && launcher.tagline) || '',
+    note: (launcher && launcher.note) || '',
+    rank: game ? game.rank : 99,
   };
 }
 function titleOf(it) {
   const f = fileName(it);
   if (isNumPlayVariant(f)) return stripExt(f).replace(/-/g, ' ');          // "NumPlay Matrices"
-  return look(it).name.trim() || it.label;
+  const fromKit = it.kind === 'asset' ? infoFor(it.asset.name) : null;
+  if (fromKit) return fromKit.title;
+  const launcher = launcherFor(f);
+  if (launcher) return stripExt(f).replace(/-/g, ' ');
+  return (look(it).name || '').trim() || it.label;
 }
 function iconEl(it, cls = 'ico') {
   const { icon } = look(it);
-  return icon ? h('img', { class: cls, src: icon, alt: '', width: 52, height: 52 }) : h('div', { class: cls }, (titleOf(it)[0] || '?').toUpperCase());
+  return icon ? h('img', { class: cls, src: icon, alt: '', width: 52, height: 52, loading: 'lazy' }) : h('div', { class: cls }, (titleOf(it)[0] || '?').toUpperCase());
 }
 
 /** Asset names that are on the calculator now, matched by the name each app shows there. */
@@ -93,11 +104,32 @@ function onCalcSet() {
   const out = new Set();
   if (!S.installed || !S.cat) return out;
   for (const name of S.installed.map((a) => a.name.trim())) {
-    const cands = S.cat.assets.filter((a) => S.apps[a.name] && S.apps[a.name].name.trim() === name);
-    if (cands.length === 1) out.add(cands[0].name);
-    else if (cands.length > 1) { const base = cands.find((a) => a.name === 'NumPlay.nwa'); if (base) out.add(base.name); }
+    let best = null, bestScore = 0;
+    for (const a of S.cat.assets) {
+      const score = assetShowsName(a.name, name);
+      if (score > bestScore) { best = a; bestScore = score; }
+    }
+    if (best) out.add(best.name);
   }
   return out;
+}
+
+/** The name the calculator lists an asset under: the kit's title, or the launcher's own name. */
+function shownName(assetName) {
+  const launcher = launcherFor(assetName);
+  if (launcher) return launcher.shownAs.trim();
+  const game = infoFor(assetName);
+  return game ? game.title.trim() : '';
+}
+
+/**
+ * The asset the calculator is listing under this name, or undefined. Scores every asset and keeps
+ * the best, because two builds can share a prefix ("Hollow Knight" / "Hollow Knight: Fungal Wastes").
+ */
+function assetShowsName(assetName, installedName) {
+  const launcher = launcherFor(assetName);
+  if (launcher) return launcher.shownAs.trim() === installedName.trim() ? Number.MAX_SAFE_INTEGER : 0;
+  return shownNameScore(assetName, installedName);
 }
 function queueMatchesCalc() {
   if (!S.installed || !S.big) return false;
@@ -133,8 +165,13 @@ function renderCalc() {
   if (S.installed) {
     const on = onCalcSet();
     const names = S.installed.map((a) => {
-      const hit = S.cat && S.cat.assets.find((x) => on.has(x.name) && S.apps[x.name] && S.apps[x.name].name.trim() === a.name.trim());
-      return hit ? titleOf(itemFor('asset', hit)) : (a.name.trim() || 'a hidden app');
+      let best = null, bestScore = 0;
+      for (const x of (S.cat ? S.cat.assets : [])) {
+        if (!on.has(x.name)) continue;
+        const score = assetShowsName(x.name, a.name);
+        if (score > bestScore) { best = x; bestScore = score; }
+      }
+      return best ? titleOf(itemFor('asset', best)) : (a.name.trim() || 'a hidden app');
     });
     now.replaceChildren('On it now: ', h('b', {}, names.length ? names.join(', ') : 'no extra apps'));
     now.hidden = false;
@@ -214,14 +251,12 @@ async function syncSaves(offerRestore) {
 }
 
 function saveRow(entry, versionIdx = 0) {
-  const info = saveInfo(entry.name);
-  const asset = info && S.cat && S.cat.assets.find((a) => a.name === info.asset);
-  const pre = info && S.apps[info.asset];
-  const icon = (asset && look(itemFor('asset', asset)).icon) || (pre && pre.icon) || '';
+  // games/games.json lists every game's save scripts, so a backup is named after its game.
+  const game = gameForSave(entry.name);
   return {
-    title: info ? info.title : entry.name.replace(/\.py$/i, ''),
-    sub: info ? entry.name : 'Python script',
-    icon,
+    title: game ? game.title : entry.name.replace(/\.py$/i, ''),
+    sub: game ? entry.name : 'Python script',
+    icon: game ? kitIcon(game.id) : '',
     version: entry.versions[versionIdx],
   };
 }
@@ -279,7 +314,7 @@ async function renderSavesSummary() {
   const files = serial ? await saves.listSaves(serial) : (calcs[0] ? await saves.listSaves(calcs[0].serial) : []);
   const who = serial ? calcLabel(S.calc.infos) : (calcs[0] ? calcs[0].model + ' · …' + saves.lastFour(calcs[0].serial) : '');
   $('savesSummary').textContent = files.length
-    ? `${files.length} backed up for ${who}: ${files.map((f) => (saveInfo(f.name) || { title: f.name }).title).join(', ')}.`
+    ? `${files.length} backed up for ${who}: ${files.map((f) => (saveRow(f).title) || f.name).join(', ')}.`
     : 'Your game saves and Python scripts are copied to this device each time you connect, so a crash or reset can’t take them.';
 }
 
@@ -295,7 +330,7 @@ async function openSaves() {
     body.append(h('div', { class: 'calc-group' }, h('b', {}, `${c.model || 'Calculator'} · …${saves.lastFour(c.serial)}`),
       isNow ? h('span', { class: 'badge ok' }, 'connected') : h('span', { class: 'badge' }, 'last seen ' + fmtDate(c.lastSeen))));
     if (!files.length) body.append(h('p', { class: 'muted small' }, 'No saves or scripts backed up for this calculator.'));
-    files.sort((a, b) => (!!saveInfo(b.name) - !!saveInfo(a.name)) || a.name.localeCompare(b.name));
+    files.sort((a, b) => (!!gameForSave(b.name) - !!gameForSave(a.name)) || a.name.localeCompare(b.name));
     for (const f of files) {
       let idx = 0;
       const r0 = saveRow(f);
@@ -371,10 +406,11 @@ function card(it0, { tagline = false } = {}) {
   const onCalc = it.kind === 'asset' && onCalcSet().has(it.asset.name);
   const stored = it.kind === 'asset' && S.stored.has(it.asset.name);
   const file = fileName(it);
-  const infoText = VARIANT_INFO[file];
+  const info = look(it);
+  const infoText = info.note;
   const open = S.openInfo.has(file);
   const size = it.kind === 'asset' ? it.asset.size : it.bytes.length;
-  const tag = tagline && TAGLINES[file];
+  const tag = tagline ? info.tagline : '';
 
   const infoBtn = infoText ? h('button', { class: 'info', type: 'button', 'aria-expanded': open, 'aria-label': 'What is this?', onclick: () => {
     if (S.openInfo.has(file)) S.openInfo.delete(file); else S.openInfo.add(file);
@@ -418,31 +454,27 @@ function renderLists() {
   for (const it of S.own) $('mineList').append(card(it));
 }
 
-// ---- names & icons for files that data/apps.json doesn't know (new releases, other sources) -------------------
-async function extractMeta(bytes) {
+// ---- names & icons -----------------------------------------------------------------------------------
+// All of it comes from upstream's kit (see js/kit.js); nothing is read out of the .nwa files any more.
+/** Load the kit once, then redraw: names, taglines and icons arrive together. */
+async function refreshKit() {
+  if (S.kit) return;
+  try {
+    S.kit = await loadKit();
+    if (!S.kit) { log('Kit: no kit found, using file names'); return; }
+    await loadGames();
+    log(`Kit: NumPlay ${kitVersion() || '?'}, ${S.kit.games.length} games`);
+    renderLists();
+  } catch (e) { log('Kit: ' + errText(e)); }
+}
+
+/** Name and icon out of a .nwa the kit doesn't know: only ever a file picked from this device. */
+async function readOwnMeta(bytes) {
   const app = new NwaApp(bytes);
   const out = {};
-  try { out.name = await app.loadName(); } catch { /* ignore */ }
-  try { out.icon = await app.loadIcon(); } catch { /* ignore */ }
+  try { out.name = await app.loadName(); } catch { /* keep the file name */ }
+  try { out.icon = await app.loadIcon(); } catch { /* keep the letter tile */ }
   return out;
-}
-function rememberMeta(asset, m) {
-  if (!m.icon && !m.name) return;
-  meta[metaKey(asset)] = m;
-  try { localStorage.setItem(META_KEY, JSON.stringify(meta)); } catch { /* full */ }
-}
-let metaRunning = false;
-async function fillMissingMeta() {
-  if (metaRunning || !S.cat || !wasmReady()) return;
-  metaRunning = true;
-  try {
-    for (const a of S.cat.assets) {
-      if ((S.apps[a.name] && S.apps[a.name].icon) || meta[metaKey(a)] || !S.stored.has(a.name)) continue;
-      rememberMeta(a, await extractMeta(await getAssetBytes(S.cat, a, { keep: false })));
-      renderLists();
-      await new Promise((r) => setTimeout(r, 30));
-    }
-  } catch (e) { log('Icons: ' + errText(e)); } finally { metaRunning = false; }
 }
 
 async function refreshStored() {
@@ -450,20 +482,12 @@ async function refreshStored() {
   S.stored = new Set();
   for (const a of S.cat.assets) if (await isStored(S.cat, a)) S.stored.add(a.name);
   renderLists(); renderOfflineNote();
-  fillMissingMeta();
 }
 function renderOfflineNote() {
   if (!S.cat) return;
   const big = homeBig(S.cat.assets);
   const n = big.filter((a) => S.stored.has(a.name)).length;
   $('offlineNote').textContent = `${n} of ${big.length} saved`;
-}
-
-async function loadAppData() {
-  try {
-    const res = await fetch('data/apps.json');
-    if (res.ok) S.apps = (await res.json()).apps || {};
-  } catch { /* offline first run: icons fall back to what is read from files */ }
 }
 
 async function loadLibrary() {
@@ -507,7 +531,7 @@ async function saveAllOffline() {
   } finally {
     btn.disabled = false;
     setTimeout(() => { btn.textContent = 'Save big apps offline'; }, 2500);
-    renderLists(); renderOfflineNote(); fillMissingMeta();
+    renderLists(); renderOfflineNote();
   }
 }
 
@@ -587,7 +611,6 @@ async function prepare(it) {
     const app = new NwaApp(bytes, it.label);
     await app.load();
     it.app = app;
-    if (it.kind === 'asset' && !(S.apps[it.asset.name] && S.apps[it.asset.name].icon)) rememberMeta(it.asset, { name: app.name, icon: app.iconUrl });
     it.state = 'ready';
     log(`Prepared ${app.name || it.label}: ${app.needsExternalData ? 'needs external data' : fmtSize(app.size)}`);
   } catch (e) {
@@ -696,7 +719,7 @@ async function boot() {
   closeOnBackdrop($('settings'));
   $('clearStore').addEventListener('click', async () => {
     if (!confirm('Remove all saved .nwa files from this device?')) return;
-    await clearStored(); meta = {}; try { localStorage.removeItem(META_KEY); } catch { /* ignore */ }
+    await clearStored();
     S.stored = new Set(); renderLists(); renderOfflineNote();
   });
   $('clearSaves').addEventListener('click', async () => {
@@ -722,7 +745,7 @@ async function boot() {
     for (const f of e.target.files) {
       const bytes = new Uint8Array(await f.arrayBuffer());
       const it = itemFor('file', { name: f.name, bytes });
-      if (!S.own.some((o) => o.key === it.key)) { S.own.push(it); if (wasmReady()) extractMeta(bytes).then((m) => { it.meta = m; renderLists(); }); }
+      if (!S.own.some((o) => o.key === it.key)) { S.own.push(it); if (wasmReady()) readOwnMeta(bytes).then((m) => { it.meta = m; renderLists(); }); }
     }
     e.target.value = '';
     renderLists();
@@ -743,11 +766,15 @@ async function boot() {
   }
 
   renderCalc();
-  await loadAppData();
+  // Names, taglines and icons come from the kit the sync workflow copies in (kit/kit.json).
+  // Loading it alongside the release means the library can draw before any .nwa is downloaded.
+  const kitReady = refreshKit();
   const missing = await loadWasm();
   if (missing.length) { $('missingList').textContent = missing.map((m) => m + '.wasm').join(' and '); $('setup').hidden = false; }
 
   await loadLibrary();
+  await kitReady;
+  renderLists();
   renderSavesSummary();
   connect(false);
 }

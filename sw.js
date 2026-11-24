@@ -1,27 +1,38 @@
 // App-shell cache so NumFlash opens offline. Release files and the wasm tools are
 // stored separately (Cache Storage keys used by the page itself).
-const SHELL = 'numflash-shell-v3';
+const SW_VERSION = 'v4';                       // bump to drop older shells
+const SHELL = 'numflash-shell-' + SW_VERSION;
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/app.js', 'js/catalog.js', 'js/wasm-loader.js', 'js/apps-meta.js', 'js/saves.js', 'data/apps.json',
-  'js/usb/dfu.js', 'js/usb/calculator.js', 'js/usb/storage.js', 'js/usb/installed.js', 'js/info.js', 'js/saves-store.js',
-  'data/apps.json', 'icons/apps/2048.png', 'icons/apps/Balatro.png', 'icons/apps/BlockBlast.png', 'icons/apps/BlockBreaker.png', 'icons/apps/BuckshotRoulette.png', 'icons/apps/Celeste.png', 'icons/apps/ChampionIsland.png', 'icons/apps/ConnectFour.png', 'icons/apps/CrossyRoad.png', 'icons/apps/FinalEarth2.png', 'icons/apps/FlappyBird.png', 'icons/apps/HollowKnight.png', 'icons/apps/Minesweeper.png', 'icons/apps/NumBlocks.png', 'icons/apps/NumChess.png', 'icons/apps/NumDash.png', 'icons/apps/NumDrive.png', 'icons/apps/NumPlay-Chinese.png', 'icons/apps/NumPlay-French.png', 'icons/apps/NumPlay-Invisible.png', 'icons/apps/NumPlay-Matrices.png', 'icons/apps/NumPlay-Upsilon.png', 'icons/apps/NumPlay.png', 'icons/apps/NumPowder.png', 'icons/apps/NumVisuals.png', 'icons/apps/PacMan.png', 'icons/apps/PortalReturns.png', 'icons/apps/Snake.png', 'icons/apps/Solitaire.png', 'icons/apps/Tetris.png', 'icons/apps/Undertale.png',
+  'js/app.js', 'js/catalog.js', 'js/wasm-loader.js', 'js/apps-meta.js', 'js/kit.js', 'js/saves.js',
+  'js/usb/dfu.js', 'js/usb/calculator.js', 'js/usb/storage.js',
   'js/nwa/linker.js', 'js/nwa/installer.js', 'js/nwa/lz4.js',
   'js/vendor/ld-glue.js', 'js/vendor/objcopy-glue.js', 'js/vendor/eadk-o.js', 'js/vendor/linker-script.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 const OPTIONAL = ['vendor/ld.wasm', 'vendor/objcopy.wasm'];
 
+// The kit is synced from upstream (see .github/workflows). Its file list changes with NumPlay, so
+// it is cached from kit.json at install time instead of being written out here.
+const KIT = ['kit/kit.json', 'kit/games.json'];
+
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL);
     await cache.addAll(FILES);
     for (const f of OPTIONAL) { try { await cache.add(f); } catch { /* not deployed */ } }
-    // app icons (read from the .nwa files at build time) so they show offline too
+    for (const f of KIT) { try { await cache.add(f); } catch { /* no kit synced yet */ } }
+    // Icons come from the kit too: cache the ones kit.json names, so they show offline.
     try {
-      const apps = (await (await fetch('data/apps.json')).json()).apps || {};
-      for (const a of Object.values(apps)) if (a.icon) { try { await cache.add(a.icon); } catch { /* ignore */ } }
-    } catch { /* no icon list */ }
+      const kit = await (await fetch('kit/kit.json')).json();
+      for (const g of kit.games || []) {
+        if (!g.id) continue;
+        try { await cache.add('kit/icons/' + encodeURIComponent(g.id) + '.png'); } catch { /* missing icon */ }
+      }
+      for (const v of kit.variants || []) {
+        try { await cache.add('kit/variants/' + encodeURIComponent(v) + '.png'); } catch { /* missing icon */ }
+      }
+    } catch { /* no kit.json yet */ }
     await self.skipWaiting();
   })());
 });
