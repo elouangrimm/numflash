@@ -1,5 +1,5 @@
 {
- "version": "1.24.25",
+ "version": "1.24.28",
  "appSpace": 2031616,
  "xlAppSpace": 6291456,
  "ram": 133652,
@@ -25,6 +25,12 @@
    "start": 2418016256,
    "end": 2424307712,
    "size": 6291456
+  },
+  {
+   "id": "xl26",
+   "start": 2417491968,
+   "end": 2424307712,
+   "size": 6815744
   }
  ],
  "base": 70556,
@@ -2169,6 +2175,676 @@
    "icon": true,
    "thumb": true,
    "preview": "gallery/circloo.gif"
+  }
+ ],
+ "saves": [
+  {
+   "id": "numdash",
+   "title": "NumDash",
+   "records": [
+    "numdash.nds",
+    "numdash.ndd",
+    "numdash1.ndl",
+    "numdash2.ndl",
+    "numdash3.ndl"
+   ]
+  },
+  {
+   "id": "crossyroad",
+   "title": "Crossy Road",
+   "records": [
+    "crossyroad.sav"
+   ]
+  },
+  {
+   "id": "numblocks",
+   "title": "NumBlocks",
+   "records": [
+    "numblocks.cfg",
+    "nb1.nbw",
+    "nb1r*",
+    "nb2.nbw",
+    "nb2r*",
+    "nb3.nbw",
+    "nb3r*",
+    "nb4.nbw",
+    "nb4r*",
+    "nb5.nbw",
+    "nb5r*",
+    "nb6.nbw",
+    "nb6r*",
+    "nb7.nbw",
+    "nb7r*",
+    "nb8.nbw",
+    "nb8r*",
+    "nb9.nbw",
+    "nb9r*"
+   ]
+  },
+  {
+   "id": "numdrive",
+   "title": "NumDrive",
+   "records": [
+    "drivemad.sav"
+   ]
+  },
+  {
+   "id": "balatro",
+   "title": "Balatro",
+   "records": [
+    "balatro.sav"
+   ]
+  },
+  {
+   "id": "buckshot",
+   "title": "Buckshot Roulette",
+   "records": [
+    "buckshot.sav"
+   ]
+  },
+  {
+   "id": "blockblast",
+   "title": "Block Blast",
+   "records": [
+    "blockblast.sav"
+   ]
+  },
+  {
+   "id": "suika",
+   "title": "Suika Game",
+   "records": [
+    "suika.sav"
+   ]
+  },
+  {
+   "id": "portal",
+   "title": "Portal Returns",
+   "records": [
+    "portal.sav"
+   ]
+  },
+  {
+   "id": "tetris",
+   "title": "Tetris",
+   "records": [
+    "tetris.sav",
+    "tetris.set"
+   ]
+  },
+  {
+   "id": "dinorun",
+   "title": "Chrome Dino",
+   "records": [
+    "dinorun.sav"
+   ]
+  },
+  {
+   "id": "doodlejump",
+   "title": "Doodle Jump",
+   "records": [
+    "doodlejump.sav",
+    "doodlejump_saves.py"
+   ]
+  },
+  {
+   "id": "chess",
+   "title": "Chess",
+   "records": [
+    "numchess.sav"
+   ]
+  },
+  {
+   "id": "flappybird",
+   "title": "Flappy Bird",
+   "records": [
+    "flappy.sav"
+   ]
+  },
+  {
+   "id": "flappydunk",
+   "title": "Flappy Dunk",
+   "records": [
+    "flappydunk.sav",
+    "flappydunk_saves.py"
+   ]
+  },
+  {
+   "id": "towerblock",
+   "title": "Tower Blocks",
+   "records": [
+    "towerblocks.sav"
+   ]
+  },
+  {
+   "id": "coreball",
+   "title": "Core Ball",
+   "records": [
+    "coreball.sav"
+   ]
+  },
+  {
+   "id": "pacman",
+   "title": "Pac-Man",
+   "records": [
+    "pacman.sav"
+   ]
+  },
+  {
+   "id": "snake",
+   "title": "Snake",
+   "records": [
+    "snake.sav"
+   ]
+  },
+  {
+   "id": "connectfour",
+   "title": "Connect Four",
+   "records": [
+    "connect4.sav"
+   ]
+  },
+  {
+   "id": "solitaire",
+   "title": "Solitaire",
+   "records": [
+    "solitaire.sav"
+   ]
+  },
+  {
+   "id": "g2048",
+   "title": "2048",
+   "records": [
+    "g2048.sav"
+   ]
+  },
+  {
+   "id": "minesweeper",
+   "title": "Minesweeper",
+   "records": [
+    "mines.sav"
+   ]
+  },
+  {
+   "id": "breakout",
+   "title": "Block Breaker",
+   "records": [
+    "breakout.sav"
+   ]
+  },
+  {
+   "id": "twoplayer",
+   "title": "2 Players",
+   "records": [
+    "twoplayer.sav"
+   ]
+  },
+  {
+   "id": "invaders",
+   "title": "Space Invaders",
+   "records": [
+    "invaders.sav"
+   ]
+  },
+  {
+   "id": "sudoku",
+   "title": "Sudoku",
+   "records": [
+    "sudoku.sav"
+   ]
+  },
+  {
+   "id": "uttt",
+   "title": "Ultimate Tic-Tac-Toe",
+   "records": [
+    "uttt.sav"
+   ]
+  },
+  {
+   "id": "sokoban",
+   "title": "Sokoban",
+   "records": [
+    "sokoban.sav"
+   ]
+  },
+  {
+   "id": "meowdoku",
+   "title": "Meowdoku",
+   "records": [
+    "meowdoku.sav"
+   ]
+  },
+  {
+   "id": "retrogo",
+   "title": "Retro-Go",
+   "records": [
+    "retrogo.cfg",
+    "rg_*"
+   ]
+  },
+  {
+   "id": "celeste",
+   "title": "Celeste",
+   "records": [
+    "celeste.sav",
+    "celeste_saves.py"
+   ]
+  },
+  {
+   "id": "hollowknight",
+   "title": "Hollow Knight",
+   "records": [
+    "hk1.sav",
+    "hk2.sav",
+    "hk3.sav",
+    "hk4.sav",
+    "hollowknight_saves.py"
+   ]
+  },
+  {
+   "id": "hkfungal",
+   "title": "Hollow Knight: Fungal Wastes",
+   "records": [
+    "hk1.sav",
+    "hk2.sav",
+    "hk3.sav",
+    "hk4.sav",
+    "hollowknight_saves.py"
+   ]
+  },
+  {
+   "id": "undertale",
+   "title": "Undertale",
+   "records": [
+    "undertale.sav",
+    "utresume.sav",
+    "utconfig.sav",
+    "undertale_saves.py"
+   ]
+  },
+  {
+   "id": "deltarune",
+   "title": "Deltarune",
+   "records": [
+    "deltarune.sav",
+    "drresume.sav",
+    "drconfig.sav",
+    "deltarune_saves.py"
+   ]
+  },
+  {
+   "id": "championisland",
+   "title": "Champion Island",
+   "records": [
+    "champion.sav",
+    "champion_saves.py"
+   ]
+  },
+  {
+   "id": "finalearth2",
+   "title": "The Final Earth 2",
+   "records": [
+    "finalearth2.sav",
+    "fe2meta.dat",
+    "finalearth2_saves.py"
+   ]
+  },
+  {
+   "id": "numpowder",
+   "title": "NumPowder",
+   "records": [
+    "numpowder.cfg",
+    "numpowder.sav",
+    "numpowder1.sav",
+    "numpowder2.sav",
+    "numpowder3.sav",
+    "numpowder4.sav",
+    "numpowder_saves.py"
+   ]
+  },
+  {
+   "id": "subway",
+   "title": "Subway Surfers",
+   "records": [
+    "subway.sav",
+    "subway_saves.py"
+   ]
+  },
+  {
+   "id": "fnaf",
+   "title": "Five Nights at Freddy's",
+   "records": [
+    "fnaf.sav",
+    "fnafres.sav",
+    "fnaf_saves.py"
+   ]
+  },
+  {
+   "id": "doom",
+   "title": "Doom",
+   "records": [
+    "doomsav0.dsg",
+    "doomsav1.dsg",
+    "doomsav2.dsg",
+    "doomsav3.dsg",
+    "doomsav4.dsg",
+    "doomsav5.dsg",
+    "doomres.sav",
+    "doom.cfg",
+    "doom_saves.py"
+   ]
+  },
+  {
+   "id": "isaac",
+   "title": "The Binding of Isaac",
+   "records": [
+    "isaac.sav",
+    "isaacrun.sav",
+    "isaac_saves.py"
+   ]
+  },
+  {
+   "id": "hillclimb",
+   "title": "Hill Climb Racing",
+   "records": [
+    "hillclimb.sav",
+    "hillclimb_saves.py"
+   ]
+  },
+  {
+   "id": "pvz",
+   "title": "Plants vs. Zombies",
+   "records": [
+    "pvz.sav",
+    "pvzlevel.sav",
+    "pvz_saves.py"
+   ]
+  },
+  {
+   "id": "sonic",
+   "title": "Sonic the Hedgehog",
+   "records": [
+    "sonic.sav",
+    "sonic_saves.py"
+   ]
+  },
+  {
+   "id": "cookieclicker",
+   "title": "Cookie Clicker",
+   "records": [
+    "cookieclicker.sav",
+    "cookieclicker_saves.py"
+   ]
+  },
+  {
+   "id": "leveldevil",
+   "title": "Level Devil",
+   "records": [
+    "leveldevil.sav",
+    "leveldevil_saves.py"
+   ]
+  },
+  {
+   "id": "jetpackjoyride",
+   "title": "Jetpack Joyride",
+   "records": [
+    "jetpackjoyride.sav",
+    "jetpackjoyride_saves.py"
+   ]
+  },
+  {
+   "id": "stickmanhook",
+   "title": "Stickman Hook",
+   "records": [
+    "stickmanhook.sav",
+    "stickmanhook_saves.py"
+   ]
+  },
+  {
+   "id": "donkeykong",
+   "title": "Donkey Kong",
+   "records": [
+    "donkeykong.sav",
+    "donkeykong_saves.py"
+   ]
+  },
+  {
+   "id": "dune",
+   "title": "Dune",
+   "records": [
+    "dune.sav",
+    "dune_saves.py"
+   ]
+  },
+  {
+   "id": "monkeymart",
+   "title": "Monkey Mart",
+   "records": [
+    "monkeymart.sav",
+    "monkeymart_saves.py"
+   ]
+  },
+  {
+   "id": "tombofthemask",
+   "title": "Tomb of the Mask",
+   "records": [
+    "tombofthemask.sav",
+    "tombofthemask_saves.py"
+   ]
+  },
+  {
+   "id": "uno",
+   "title": "UNO",
+   "records": [
+    "uno.sav",
+    "uno_saves.py"
+   ]
+  },
+  {
+   "id": "fnf",
+   "title": "Friday Night Funkin'",
+   "records": [
+    "fnf.sav",
+    "fnf_saves.py"
+   ]
+  },
+  {
+   "id": "angrybirds",
+   "title": "Angry Birds",
+   "records": [
+    "angrybirds.sav",
+    "angrybirds_saves.py"
+   ]
+  },
+  {
+   "id": "numvisuals",
+   "title": "NumVisuals",
+   "records": [
+    "numvisuals.sav"
+   ]
+  },
+  {
+   "id": "polytrack",
+   "title": "PolyTrack",
+   "records": [
+    "polytrack.sav",
+    "polytrack_saves.py",
+    "polytrack_ghosts.sav"
+   ]
+  },
+  {
+   "id": "paperclips",
+   "title": "Universal Paperclips",
+   "records": [
+    "paperclips.sav",
+    "paperclips_saves.py"
+   ]
+  },
+  {
+   "id": "badtime",
+   "title": "Bad Time Simulator",
+   "records": [
+    "badtime.sav",
+    "badtime_saves.py"
+   ]
+  },
+  {
+   "id": "mahjong",
+   "title": "Mahjong",
+   "records": [
+    "mahjong.sav",
+    "mahjong_saves.py"
+   ]
+  },
+  {
+   "id": "rider",
+   "title": "Rider",
+   "records": [
+    "rider.sav",
+    "rider_saves.py"
+   ]
+  },
+  {
+   "id": "snowrider",
+   "title": "Snow Rider 3D",
+   "records": [
+    "snowrider.sav",
+    "snowrider_saves.py"
+   ]
+  },
+  {
+   "id": "templerun",
+   "title": "Temple Run",
+   "records": [
+    "templerun.sav",
+    "templerun_saves.py"
+   ]
+  },
+  {
+   "id": "fnaf2",
+   "title": "Five Nights at Freddy's 2",
+   "records": [
+    "fnaf2.sav",
+    "fnaf2res.sav",
+    "fnaf2_saves.py"
+   ]
+  },
+  {
+   "id": "fnaf3",
+   "title": "Five Nights at Freddy's 3",
+   "records": [
+    "fnaf3.sav",
+    "fnaf3res.sav",
+    "fnaf3_saves.py"
+   ]
+  },
+  {
+   "id": "fnaf4",
+   "title": "Five Nights at Freddy's 4",
+   "records": [
+    "fnaf4.sav",
+    "fnaf4res.sav",
+    "fnaf4_saves.py"
+   ]
+  },
+  {
+   "id": "fnafworld",
+   "title": "FNAF World",
+   "records": [
+    "fnafw1.sav",
+    "fnafw2.sav",
+    "fnafw3.sav",
+    "fnafw_saves.py"
+   ]
+  },
+  {
+   "id": "famidash",
+   "title": "Famidash",
+   "records": [
+    "famidash.sav",
+    "famidash_saves.py"
+   ]
+  },
+  {
+   "id": "clashroyale",
+   "title": "Clash Royale",
+   "records": [
+    "clashroyale.sav",
+    "crresume.sav",
+    "clashroyale_saves.py"
+   ]
+  },
+  {
+   "id": "catninja",
+   "title": "Cat Ninja",
+   "records": [
+    "catninja.sav",
+    "catninja_saves.py"
+   ]
+  },
+  {
+   "id": "kingdomrush",
+   "title": "Kingdom Rush",
+   "records": [
+    "kingdomrush.sav",
+    "kingdomrush_saves.py"
+   ]
+  },
+  {
+   "id": "mrbullet",
+   "title": "Mr Bullet",
+   "records": [
+    "mrbullet.sav",
+    "mrbullet_saves.py"
+   ]
+  },
+  {
+   "id": "numpico",
+   "title": "NumPico",
+   "records": [
+    "numpico.cfg",
+    "p8_*"
+   ]
+  },
+  {
+   "id": "motox3m",
+   "title": "Moto X3M",
+   "records": [
+    "motox3m.sav",
+    "motox3m_saves.py"
+   ]
+  },
+  {
+   "id": "amongus",
+   "title": "Among Us",
+   "records": [
+    "amongus.sav",
+    "amongus.set",
+    "amongus_saves.py"
+   ]
+  },
+  {
+   "id": "imposter",
+   "title": "Imposter",
+   "records": [
+    "imposter.sav",
+    "imposter_saves.py"
+   ]
+  },
+  {
+   "id": "fourplayer",
+   "title": "2 3 4 Players",
+   "records": [
+    "fourplayer.sav",
+    "fourplayer_saves.py"
+   ]
+  },
+  {
+   "id": "circloo",
+   "title": "circloO",
+   "records": [
+    "circloo.sav",
+    "circloo_saves.py"
+   ]
   }
  ]
 }
