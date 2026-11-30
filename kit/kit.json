@@ -1,5 +1,5 @@
 {
- "version": "1.24.28",
+ "version": "1.24.31",
  "appSpace": 2031616,
  "xlAppSpace": 6291456,
  "ram": 133652,
@@ -33,10 +33,10 @@
    "size": 6815744
   }
  ],
- "base": 70556,
+ "base": 70568,
  "baseAlone": 56244,
  "runtime": 248,
- "numplay": 2014448,
+ "numplay": 2014672,
  "link": [
   "-r",
   "--gc-sections",
@@ -144,7 +144,8 @@
    "amongus": "  .rodata.np.77.amongus : {\n    np_amongus_begin = .;\n    KEEP(*(.rodata.np.77.amongus.0head))\n    *(.rodata.np.77.amongus)\n    *(.rodata.np.77.amongus.init)\n    KEEP(*(.rodata.np.77.amongus.shots))\n    KEEP(*(.rodata.np.77.amongus.zztail))\n    np_amongus_end = .;\n  }\n",
    "imposter": "  .rodata.np.78.imposter : {\n    np_imposter_begin = .;\n    KEEP(*(.rodata.np.78.imposter.0head))\n    *(.rodata.np.78.imposter)\n    *(.rodata.np.78.imposter.init)\n    KEEP(*(.rodata.np.78.imposter.shots))\n    KEEP(*(.rodata.np.78.imposter.zztail))\n    np_imposter_end = .;\n  }\n",
    "fourplayer": "  .rodata.np.79.fourplayer : {\n    np_fourplayer_begin = .;\n    KEEP(*(.rodata.np.79.fourplayer.0head))\n    *(.rodata.np.79.fourplayer)\n    *(.rodata.np.79.fourplayer.init)\n    KEEP(*(.rodata.np.79.fourplayer.shots))\n    KEEP(*(.rodata.np.79.fourplayer.zztail))\n    np_fourplayer_end = .;\n  }\n",
-   "circloo": "  .rodata.np.80.circloo : {\n    np_circloo_begin = .;\n    KEEP(*(.rodata.np.80.circloo.0head))\n    *(.rodata.np.80.circloo)\n    *(.rodata.np.80.circloo.init)\n    KEEP(*(.rodata.np.80.circloo.shots))\n    KEEP(*(.rodata.np.80.circloo.zztail))\n    np_circloo_end = .;\n  }\n"
+   "circloo": "  .rodata.np.80.circloo : {\n    np_circloo_begin = .;\n    KEEP(*(.rodata.np.80.circloo.0head))\n    *(.rodata.np.80.circloo)\n    *(.rodata.np.80.circloo.init)\n    KEEP(*(.rodata.np.80.circloo.shots))\n    KEEP(*(.rodata.np.80.circloo.zztail))\n    np_circloo_end = .;\n  }\n",
+   "gswitch2": "  .rodata.np.81.gswitch2 : {\n    np_gswitch2_begin = .;\n    KEEP(*(.rodata.np.81.gswitch2.0head))\n    *(.rodata.np.81.gswitch2)\n    *(.rodata.np.81.gswitch2.init)\n    KEEP(*(.rodata.np.81.gswitch2.shots))\n    KEEP(*(.rodata.np.81.gswitch2.zztail))\n    np_gswitch2_end = .;\n  }\n"
   },
   "app": "  .rodata.np.@N@.@ID@ : {\n    np_@ID@_begin = .;\n    KEEP(*(.rodata.np.@N@.@ID@.0head))\n    *(.rodata.np.@N@.@ID@)\n    *(.rodata.np.@N@.@ID@.init)\n    KEEP(*(.rodata.np.@N@.@ID@.shots))\n    KEEP(*(.rodata.np.@N@.@ID@.zztail))\n    np_@ID@_end = .;\n  }\n",
   "module": "/* First step of a NumPlay module: `ld -r -d -T tools/module.ld game.o`.\n   Merges a game into one code section, one .data and one .bss, and drops what\n   the launcher does not need (the game's own name, icon and unwind tables, and\n   its constructor lists: the installer's start code never runs them, so a game\n   on its own doesn't either). .eh_frame stays, in the code: an app linked with\n   GCC's crtbegin.o points to it (frame_dummy's __EH_FRAME_BEGIN__). */\nSECTIONS {\n  /DISCARD/ : {\n    *(.rodata.eadk_app_name) *(.rodata.eadk_app_icon) *(.rodata.eadk_api_level)\n    *(.ARM.exidx*) *(.ARM.extab*) *(.comment) *(.note*) *(.debug*)\n    *(.init_array*) *(.fini_array*) *(.preinit_array*)\n  }\n  .text : {\n    *(.text .text.* .rodata .rodata.* .glue_7 .glue_7t .vfp11_veneer .v4_bx)\n    *(.eh_frame .eh_frame.* .gcc_except_table .gcc_except_table.*)\n  }\n  .data : { *(.data .data.*) }\n  .bss : { *(.bss .bss.* COMMON) }\n}\n"
@@ -210,8 +211,8 @@
    "top": "0x5D9C3A",
    "bottom": "0x2E2116",
    "accent": "0x7FCC4A",
-   "flash": 377520,
-   "ram": 130392,
+   "flash": 377744,
+   "ram": 130400,
    "heap": 0,
    "default": true,
    "upsilon": false,
@@ -219,7 +220,7 @@
    "systems": null,
    "xl": false,
    "carts": false,
-   "bytes": 282011,
+   "bytes": 282213,
    "appFlash": null,
    "icon": true,
    "thumb": true,
@@ -2175,6 +2176,31 @@
    "icon": true,
    "thumb": true,
    "preview": "gallery/circloo.gif"
+  },
+  {
+   "id": "gswitch2",
+   "index": 81,
+   "rank": 50,
+   "title": "G-Switch 2",
+   "tagline": "Flip gravity at full speed",
+   "credit": "Based on G-Switch 2 by Vasco Freitas",
+   "top": "0x168CA8",
+   "bottom": "0x0B2638",
+   "accent": "0x4CEEFF",
+   "flash": 492464,
+   "ram": 54960,
+   "heap": 0,
+   "default": false,
+   "upsilon": false,
+   "roms": false,
+   "systems": null,
+   "xl": true,
+   "carts": false,
+   "bytes": 253412,
+   "appFlash": null,
+   "icon": true,
+   "thumb": true,
+   "preview": "gallery/gswitch2.gif"
   }
  ],
  "saves": [
@@ -2844,6 +2870,14 @@
    "records": [
     "circloo.sav",
     "circloo_saves.py"
+   ]
+  },
+  {
+   "id": "gswitch2",
+   "title": "G-Switch 2",
+   "records": [
+    "gswitch2.sav",
+    "gswitch2_saves.py"
    ]
   }
  ]
