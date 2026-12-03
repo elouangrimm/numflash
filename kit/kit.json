@@ -1,11 +1,11 @@
 {
- "version": "1.24.31",
+ "version": "1.24.32",
  "appSpace": 2031616,
  "xlAppSpace": 6291456,
  "ram": 133652,
  "ramLimit": 148928,
  "upsilonRam": 107674,
- "launcherRam": 480,
+ "launcherRam": 400,
  "arena": 98304,
  "spaces": [
   {
@@ -33,10 +33,10 @@
    "size": 6815744
   }
  ],
- "base": 70568,
- "baseAlone": 56244,
- "runtime": 248,
- "numplay": 2014672,
+ "base": 70780,
+ "baseAlone": 56536,
+ "runtime": 244,
+ "numplay": 2014884,
  "link": [
   "-r",
   "--gc-sections",
