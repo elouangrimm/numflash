@@ -1,5 +1,5 @@
 {
- "version": "1.24.32",
+ "version": "1.24.33",
  "appSpace": 2031616,
  "xlAppSpace": 6291456,
  "ram": 133652,
@@ -395,7 +395,7 @@
    "systems": null,
    "xl": false,
    "carts": false,
-   "bytes": 36549,
+   "bytes": 36521,
    "appFlash": null,
    "icon": true,
    "thumb": true,
@@ -962,7 +962,7 @@
    "preview": "previews/celeste.gif",
    "alone": {
     "file": "Celeste.nwa",
-    "size": 2014924
+    "size": 2015168
    }
   },
   {
@@ -991,7 +991,7 @@
    "preview": "gallery/hollowknight.gif",
    "alone": {
     "file": "HollowKnight.nwa",
-    "size": 2021756
+    "size": 2022056
    }
   },
   {
@@ -1095,7 +1095,7 @@
    "preview": "gallery/championisland.gif",
    "alone": {
     "file": "ChampionIsland.nwa",
-    "size": 2024272
+    "size": 2024528
    }
   },
   {
@@ -1583,7 +1583,7 @@
    "top": "0x8FD3F4",
    "bottom": "0x3D7A24",
    "accent": "0xE0262B",
-   "flash": 1729112,
+   "flash": 1729728,
    "ram": 85984,
    "heap": 65536,
    "default": false,
@@ -1592,7 +1592,7 @@
    "systems": null,
    "xl": true,
    "carts": false,
-   "bytes": 849195,
+   "bytes": 849797,
    "appFlash": null,
    "icon": true,
    "thumb": true,
@@ -1899,7 +1899,7 @@
    "preview": "gallery/fnafworld.gif",
    "alone": {
     "file": "FiveNightsAtFreddysWorld.nwa",
-    "size": 4830928
+    "size": 4830976
    }
   },
   {
